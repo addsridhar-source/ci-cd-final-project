@@ -1,4 +1,3 @@
-
 {
   "name": "ci-cd-final-project",
   "version": "1.0.0",
@@ -9,7 +8,22 @@
     "test": "jest"
   },
   "devDependencies": {
-    "eslint": "^9.0.0",
-    "jest": "^30.0.0"
-  }
+    "eslint": "^9.39.5",
+    "jest": "^30.5.2"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/addsridhar-source/ci-cd-final-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/addsridhar-source/ci-cd-final-project/issues"
+  },
+  "homepage": "https://github.com/addsridhar-source/ci-cd-final-project#readme"
 }
