@@ -1,28 +1,38 @@
+
 name: CI workflow
 
 on:
   push:
-    branches: push on main branch
+    branches:
+      - main
+
   pull_request:
-    branches: pull_request on main branch
+    branches:
+      - main
+
+permissions:
+  contents: read
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+
     steps:
-      - name: checkout
-        uses: action/checkout@3
-      - name: setup Node.js
-        uses: action/setup-node@v3
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
-          node-version: 20.20.2
+          node-version: 20
+          cache: npm
+
       - name: Install dependencies
-        run: nap ci
+        run: npm ci
 
       - name: Lint with ESLint
-         run: npm run lint
+        run: npm run lint
 
       - name: Run unit tests with Jest
-         run: npm test
-
-
+        run: npm test
