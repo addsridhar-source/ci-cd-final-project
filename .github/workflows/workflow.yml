@@ -1,0 +1,28 @@
+name: CI workflow
+
+on:
+  push:
+    branches: push on main branch
+  pull_request:
+    branches: pull_request on main branch
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout
+        uses: action/checkout@3
+      - name: setup Node.js
+        uses: action/setup-node@v3
+        with:
+          node-version: 20
+      - name: Install dependencies
+        run: nap ci
+
+      - name: Lint with ESLint
+         run: npm run lint
+
+      - name: Run unit tests with Jest
+         run: npm test
+
+
