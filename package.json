@@ -1,0 +1,15 @@
+
+{
+  "name": "ci-cd-final-project",
+  "version": "1.0.0",
+  "description": "Node.js CI/CD learning project",
+  "main": "index.js",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "jest": "^30.0.0"
+  }
+}
